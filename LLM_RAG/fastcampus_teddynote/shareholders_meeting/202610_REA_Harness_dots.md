@@ -17,5 +17,6 @@
 
 ** TDD - Formal verification 관련 skill - discord 확인하기 
 
+
 ** multi-layer verification (Claude Code) 
-<img width="638" height="703" alt="image" src="https://github.com/user-attachments/assets/a5171303-c1ee-4431-b1aa-7fce7ff28367" />
+    - <img width="638" height="703" alt="image" src="https://github.com/user-attachments/assets/a5171303-c1ee-4431-b1aa-7fce7ff28367" />
