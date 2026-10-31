@@ -9,14 +9,14 @@
 
 
 
-** Anthropic 기술 블로그 꼭 보기!!! (양질의 기술 관련한 정보를 너무나도 많이 얻을 수 있음)
-* https://www.anthropic.com/news/cyber-verification-program
-    - research 연구 부분 꼭 보기!!!!
-    -  overview > engineering > 관심분야 클릭해서 읽어보고 해당 부분 클로드에게 내용 파악 및 분석 해달라고 요청 > 그리고 내 프로젝트에 이런 내용/기술을 어떻게 적용할 수 있을 지 요청하면 REA 방식같이 적용할 수 있는 프로세스가 될 수 있음! 
+* Anthropic 기술 블로그 꼭 보기!!! (양질의 기술 관련한 정보를 너무나도 많이 얻을 수 있음)
+    - https://www.anthropic.com/news/cyber-verification-program
+        - research 연구 부분 꼭 보기!!!!
+        - overview > engineering > 관심분야 클릭해서 읽어보고 해당 부분 클로드에게 내용 파악 및 분석 해달라고 요청 > 그리고 내 프로젝트에 이런 내용/기술을 어떻게 적용할 수 있을 지 요청하면 REA 방식같이 적용할 수 있는 프로세스가 될 수 있음! 
 
 
-** TDD - Formal verification 관련 skill - discord 확인하기 
+* TDD - Formal verification 관련 skill - discord 확인하기 
 
 
-** multi-layer verification (Claude Code) 
+* multi-layer verification (Claude Code) 
     - <img width="638" height="703" alt="image" src="https://github.com/user-attachments/assets/a5171303-c1ee-4431-b1aa-7fce7ff28367" />
